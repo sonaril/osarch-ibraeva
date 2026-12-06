@@ -1,5 +1,5 @@
 # Lab 7 — CLI dojo
-Pair: Ibraeva Nursaya · Started: 14:24 · Finished: 
+Pair: Ibraeva Nursaya · Started: 14:24 · Finished: 15:51
 
 | # | Challenge | Command | Time |
 |---|-----------|---------|------|
@@ -37,6 +37,8 @@ evidence/output-for-five-hardest.txt — output of challenges 13, 16, 17, 18, 19
 - 10: I typed ping -n 2 <10.0.2.1> with angle brackets; CMD treats < and > as redirection, so it printed "The syntax of the command is incorrect". Without the brackets it worked.
 - 15: taskkill /im notepad.exe printed an ERROR for one Notepad process (it can only be ended with /F); the Notepad I started was ended successfully, and tasklist then showed no Notepad left. I did not use /F.
 - 20: the first sfc /verifyonly was run in a normal window and said an administrator console is required; in the Administrator window it worked.
+- 17: in a normal window forfiles printed "Access is denied" for C:\Windows\Logs\MeasuredBoot and \Telephony (protected folders); all other files were listed, and Administrator rights are not needed for this task.
+- The VM froze while Windows Update was installing; I powered it off, checked that C:\dojo, C:\dojo-copy and robocopy.log were intact, and then built the evidence file. After the reboot the PIDs and the boot time in the evidence file differ from the first run (challenges 13, 14, 16, 18).
 - 12: tracert showed only one hop (the VM network is NAT in VirtualBox).
 
 ## AI use
