@@ -38,7 +38,7 @@ evidence/output-for-five-hardest.txt — output of challenges 13, 16, 17, 18, 19
 - 15: taskkill /im notepad.exe printed an ERROR for one Notepad process (it can only be ended with /F); the Notepad I started was ended successfully, and tasklist then showed no Notepad left. I did not use /F.
 - 20: the first sfc /verifyonly was run in a normal window and said an administrator console is required; in the Administrator window it worked.
 - 17: in a normal window forfiles printed "Access is denied" for C:\Windows\Logs\MeasuredBoot and \Telephony (protected folders); all other files were listed, and Administrator rights are not needed for this task.
-- The VM froze while Windows Update was installing; I powered it off, checked that C:\dojo, C:\dojo-copy and robocopy.log were intact, and then built the evidence file. After the reboot the PIDs and the boot time in the evidence file differ from the first run (challenges 13, 14, 16, 18).
+- The VM froze while Windows Update was installing; I powered it off, checked that C:\dojo, C:\dojo-copy and robocopy.log were intact, and then built the evidence file. After the reboot the service PIDs (challenge 16) and the boot time (challenge 18) in the evidence file differ from the first run; the PID 588 for port 135 (challenges 13 and 14) stayed the same.
 - 12: tracert showed only one hop (the VM network is NAT in VirtualBox).
 
 ## AI use
