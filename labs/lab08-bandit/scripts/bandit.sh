@@ -31,3 +31,5 @@ EOF
 chmod +x scripts/bandit.sh
 ls -l scripts
 ./scripts/bandit.sh
+bandit.sh: I need exactly one argument, the level number.
+Usage: ./scripts/bandit.sh <level>
