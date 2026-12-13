@@ -31,6 +31,10 @@ Date: 13.12.2026
 ## What did not work the first time
 - On level 0 I typed the password wrong several times and got `Permission denied`, then the connection closed. The password is typed blind (nothing is echoed), so I retyped it slowly with the English keyboard layout.
 - I ran `sudo apt install shellcheck` while logged in to the Bandit server and got `sudo must be owned by uid 0`. I was on the game server, not in my own VM, so I logged out and installed it in the VM.
+- My first version of the script failed with `syntax error near unexpected token 'then'` on line 3. I printed that line with `sed -n 3p scripts/bandit.sh` and saw I had typed `if[[` without a space; bash only knows `if` when it is a separate word. After fixing it, `bash -n scripts/bandit.sh` printed nothing, so the syntax was fine.
+- The next error was `invalid regular expression '^[0-9]+$': Unmatched [` on line 5: I had mistyped the brackets in the number check, and a leftover `exit 1; fi` line from an earlier edit was still in the file. I retyped the line and deleted the leftover one.
+- I created `bandit.sh` in Notepad on Windows, but the file was 0 bytes when I looked at it (`dir` showed `Length 0`), so it never reached the VM through git. I recreated the script inside the VM instead, where line endings are also correct (LF, not CRLF).
+- When I committed the script, the whole terminal session (the `cat > ... <<'EOF'` command and its output) ended up inside `scripts/bandit.sh`, and `bash -n` reported a syntax error on line 35. I replaced the file with only the script code.
 
 ## Evidence
 - [evidence/script-run-level-5.txt](evidence/script-run-level-5.txt) — the script connecting as bandit5
