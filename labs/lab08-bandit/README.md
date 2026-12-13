@@ -1,6 +1,5 @@
 # Lab 8 — Bandit 0–12, and my first bash script
-Pair: Zhanat Nurtas / Ibraeva Nursaya · Driver first half: <кто>
-Machine: <host>, guest lab01-ubuntu (Ubuntu Server)
+Pair: Zhanat Nurtas / Ibraeva Nursaya 
 Date: 13.12.2026
 
 ## Levels
