@@ -1,0 +1,8 @@
+$ ./scripts/bandit.sh
+bandit.sh: I need exactly one argument, the level number.
+Usage: ./scripts/bandit.sh <level>
+exit code: 1
+
+$ ./scripts/bandit.sh abc
+bandit.sh: 'abc' is not a number, please give digits only (for example 5).
+exit code: 1
