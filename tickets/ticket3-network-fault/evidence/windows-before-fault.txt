@@ -1,0 +1,21 @@
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=38ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=39ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=38ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=38ms TTL=115
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 38ms, Maximum = 39ms, Average = 38ms
+
+Pinging google.com [142.250.185.78] with 32 bytes of data:
+Reply from 142.250.185.78: bytes=32 time=41ms TTL=115
+Reply from 142.250.185.78: bytes=32 time=41ms TTL=115
+Reply from 142.250.185.78: bytes=32 time=42ms TTL=115
+Reply from 142.250.185.78: bytes=32 time=41ms TTL=115
+
+Ping statistics for 142.250.185.78:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 41ms, Maximum = 42ms, Average = 41ms

@@ -1,0 +1,24 @@
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : DESKTOP-7LG5IR3
+   Primary Dns Suffix  . . . . . . . : 
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter Ethernet:
+
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Intel(R) PRO/1000 MT Desktop Adapter
+   Physical Address. . . . . . . . . : 08-00-27-C1-C3-E8
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+   IPv6 Address. . . . . . . . . . . : fd17:625c:f037:2:f392:6cb:924e:4051(Preferred) 
+   Temporary IPv6 Address. . . . . . : fd17:625c:f037:2:3970:659a:ccfe:a15a(Preferred) 
+   Link-local IPv6 Address . . . . . : fe80::1142:2fdc:158:687c%3(Preferred) 
+   Autoconfiguration IPv4 Address. . : 169.254.97.211(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.0.0
+   Default Gateway . . . . . . . . . : fe80::2%3
+   DNS Servers . . . . . . . . . . . : fd17:625c:f037:2::3
+   NetBIOS over Tcpip. . . . . . . . : Enabled

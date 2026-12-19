@@ -1,0 +1,19 @@
+
+Configuration for interface "Ethernet"
+    DHCP enabled:                         No
+    IP Address:                           169.254.97.211
+    Subnet Prefix:                        169.254.0.0/16 (mask 255.255.0.0)
+    InterfaceMetric:                      25
+    Statically Configured DNS Servers:    None
+    Register with which suffix:           Primary only
+    Statically Configured WINS Servers:   None
+
+Configuration for interface "Loopback Pseudo-Interface 1"
+    DHCP enabled:                         No
+    IP Address:                           127.0.0.1
+    Subnet Prefix:                        127.0.0.0/8 (mask 255.0.0.0)
+    InterfaceMetric:                      75
+    Statically Configured DNS Servers:    None
+    Register with which suffix:           Primary only
+    Statically Configured WINS Servers:   None
+

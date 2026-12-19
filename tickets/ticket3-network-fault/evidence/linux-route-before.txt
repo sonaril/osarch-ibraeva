@@ -1,0 +1,1 @@
+10.0.9.0/24 dev enp0s3 proto kernel scope link src 10.0.9.15 

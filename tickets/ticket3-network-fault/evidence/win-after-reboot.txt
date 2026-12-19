@@ -1,0 +1,51 @@
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : DESKTOP-7LG5IR3
+   Primary Dns Suffix  . . . . . . . : 
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter Ethernet:
+
+   Connection-specific DNS Suffix  . : .
+   Description . . . . . . . . . . . : Intel(R) PRO/1000 MT Desktop Adapter
+   Physical Address. . . . . . . . . : 08-00-27-C1-C3-E8
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   IPv6 Address. . . . . . . . . . . : fd17:625c:f037:2:f392:6cb:924e:4051(Preferred) 
+   Temporary IPv6 Address. . . . . . : fd17:625c:f037:2:3970:659a:ccfe:a15a(Preferred) 
+   Link-local IPv6 Address . . . . . : fe80::1142:2fdc:158:687c%3(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 10.0.2.15(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : Saturday, December 19, 2026 9:10:21 PM
+   Lease Expires . . . . . . . . . . : Sunday, December 20, 2026 9:10:21 PM
+   Default Gateway . . . . . . . . . : fe80::2%3
+                                       10.0.2.2
+   DHCP Server . . . . . . . . . . . : 10.0.2.2
+   DNS Servers . . . . . . . . . . . : 10.0.2.3
+                                       fd17:625c:f037:2::3
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=147ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=108ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=123ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=109ms TTL=128
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 108ms, Maximum = 147ms, Average = 121ms
+
+Pinging google.com [192.178.183.102] with 32 bytes of data:
+Reply from 192.178.183.102: bytes=32 time=122ms TTL=128
+Reply from 192.178.183.102: bytes=32 time=125ms TTL=128
+Reply from 192.178.183.102: bytes=32 time=221ms TTL=128
+Reply from 192.178.183.102: bytes=32 time=118ms TTL=128
+
+Ping statistics for 192.178.183.102:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 118ms, Maximum = 221ms, Average = 146ms
