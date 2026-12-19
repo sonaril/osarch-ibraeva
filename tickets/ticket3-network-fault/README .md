@@ -35,4 +35,5 @@ Madina's message gives two key clues: *"It was working on Friday"* means somethi
 
 ## 5. What I would do differently
 
-On Linux, I initially ran `cat /etc/netplan/*.yaml` without `sudo` and hit a `Permission denied` error. It was fixed by a simple `sudo !!` but later on I won't make such a mistake again. I also could have checked the routing table (`ip route`) right alongside `ip addr` in a single step. Next time, I would check the interface IP and routing table together first, and always use `sudo` when inspecting `/etc/netplan/` files.
+On Windows I looked at `netsh interface show interface` and `ipconfig /all` first, and only then opened `netsh interface ip show config`. The `169.254.x.x` address in `ipconfig /all` already pointed to DHCP, so I could have gone straight to the netsh output and saved a few steps.
+After switching DHCP back on, I rebooted right away. Next time I would first try `ipconfig /release` and `ipconfig /renew` to see the new lease at once, and only then reboot to confirm the fix persists.
