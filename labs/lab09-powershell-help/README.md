@@ -44,7 +44,7 @@ Date: 26.12.2026
 **Path:** `Get-Process | Get-Member -MemberType Property` to `Get-Process | Get-Member *Memory*`
 
 ### Q10 - full type name of Get-Service output
-**Answer:** `System.ServiceProcess.ServiceController` (underlying .NET class `System.ServiceProcess.ServiceController`).
+**Answer:** `System.ServiceProcess.ServiceController`.
 **Path:** `Get-Service | Get-Member`
 
 ### Q11 - about_ topic for comparison operators and case-sensitive equality
